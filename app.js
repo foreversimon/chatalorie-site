@@ -64,6 +64,8 @@
       sourceDesc: '需要 Flutter 3.50 或更新的稳定版。初始化脚本会自动生成 Android / iOS 平台目录与权限配置。',
       copy: '复制',
       copied: '已复制',
+      footerWechat: '微信交流：windsyouarethehero',
+      footerWechatCopied: '已复制微信号：windsyouarethehero',
     },
     en: {
       navScreens: 'UI Tour',
@@ -114,6 +116,8 @@
       sourceDesc: 'Requires Flutter 3.50+ stable. The bootstrap script configures Android & iOS platform directories and permissions.',
       copy: 'Copy',
       copied: 'Copied',
+      footerWechat: 'WeChat: windsyouarethehero',
+      footerWechatCopied: 'Copied: windsyouarethehero',
     },
   };
 
@@ -1005,6 +1009,24 @@
           setTimeout(() => {
             copyBtn.textContent = i18n[currentLang].copy;
           }, 1600);
+        } catch (_) {
+          // clipboard unavailable
+        }
+      });
+    }
+
+    const wechatBtn = document.getElementById('copyWechatBtn');
+    if (wechatBtn) {
+      wechatBtn.addEventListener('click', async () => {
+        const span = wechatBtn.querySelector('span');
+        try {
+          await navigator.clipboard.writeText('windsyouarethehero');
+          if (span) {
+            span.textContent = i18n[currentLang].footerWechatCopied;
+            setTimeout(() => {
+              span.textContent = i18n[currentLang].footerWechat;
+            }, 1800);
+          }
         } catch (_) {
           // clipboard unavailable
         }

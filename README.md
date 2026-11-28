@@ -48,6 +48,13 @@ python -m http.server 8765
    - **Branch**：`main` · `/ (root)`
 3. 点击 **Save**，等待约 1–2 分钟即可生效。
 
+## 联系与交流
+
+如果你在使用中有任何问题、功能建议，或者想交流 AI / 健身控卡相关想法，欢迎通过以下方式联系我：
+
+- **微信**：`windsyouarethehero`（添加时可备注 `Chatalorie`）
+- **GitHub Issues**：https://github.com/foreversimon/Chatalorie/issues
+
 ## 请作者喝杯咖啡
 
 Chatalorie 完全免费开源、本地存储无广告。如果这个项目对你有帮助，欢迎顺手在 GitHub 留一颗 Star，也欢迎请作者喝杯咖啡支持持续维护 ☕
