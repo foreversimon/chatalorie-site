@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chatalorie — 以对话为入口的本地优先健身与营养日志</title>
+  <meta name="description" content="Chatalorie 是一款开源、本地优先的 AI 对话健身与饮食日志 App。支持拍照、外卖小票、文字与离线语音记录饮食、训练与体重，自带 API Key，数据保存在设备本地。">
+  <meta property="og:title" content="Chatalorie — 对话式本地优先健身日志">
+  <meta property="og:description" content="拍照、小票或说一句，记录饮食、训练与体重。数据保存在本机，AI 模型由你自由配置。">
+  <meta property="og:image" content="./assets/chatalorie_logo.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/chatalorie_logo.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img class="brand-icon" src="./favicon.svg" alt="Chatalorie Logo">
+        <span>Chatalorie</span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#screens" data-i18n="navScreens">界面一览</a>
+        <a href="#features" data-i18n="navFeatures">核心功能</a>
+        <a href="#usage" data-i18n="navUsage">主要用法</a>
+        <a href="#download" data-i18n="navDownload">下载安装</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language">EN</button>
+        <a class="github-pill" href="https://github.com/foreversimon/Chatalorie" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+          <span>GitHub</span>
+          <span class="star-chip num" title="GitHub Stars">★ <span class="js-star-count">0</span></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Faithful Interactive Phone Showcase -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="dot"></span>
+            <span data-i18n="badge">开源 · 本地优先 · Flutter 跨端</span>
+          </div>
+
+          <h1>
+            <span data-i18n="heroTitle1">拍照、小票或说一句，</span><br>
+            <span class="accent-text" data-i18n="heroTitle2">把饮食与训练记成日志</span>
+          </h1>
+
+          <p class="hero-desc" data-i18n="heroDesc">
+            Chatalorie 是一款以 AI 对话为入口的健身与营养日志 App。拍餐食或外卖小票、文字或离线语音记录饮食、训练和体重；所有数据保存在本机，AI 模型由你自带 Key 自由配置。
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary js-direct-download" href="https://github.com/foreversimon/Chatalorie/releases/download/v0.2.1/Chatalorie-v0.2.1-android-arm64.apk" download>
+              <span>⬇</span>
+              <span class="js-dl-label">立即下载 (v0.2.1)</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/foreversimon/Chatalorie" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="ctaStar">GitHub 开源仓库</span>
+              <span class="star-chip num">★ <span class="js-star-count">0</span></span>
+            </a>
+          </div>
+
+          <p class="hero-subhint">
+            <span data-i18n="heroSubHint1">Android ARM64 直链下载 · </span>
+            <a href="#download" data-i18n="heroSubHint2">查看全部版本与源码运行</a>
+          </p>
+
+          <div class="hero-stats">
+            <a class="stat-item" href="https://github.com/foreversimon/Chatalorie/stargazers" target="_blank" rel="noopener noreferrer">
+              <span class="stat-value num" style="color: var(--amber);">★ <span class="js-star-count">0</span></span>
+              <span class="stat-label" data-i18n="statStarsLabel">GitHub Stars</span>
+            </a>
+            <a class="stat-item" href="https://github.com/foreversimon/Chatalorie/releases/latest" target="_blank" rel="noopener noreferrer">
+              <span class="stat-value num js-latest-version" style="color: var(--accent);">v0.2.1</span>
+              <span class="stat-label" data-i18n="statVersionLabel">最新版本</span>
+            </a>
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="statLocalValue">100% 本地</span>
+              <span class="stat-label" data-i18n="statLocalLabel">SQLite 存储 · 无自建后端</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" data-i18n="statLangValue">简 / 繁 / EN</span>
+              <span class="stat-label" data-i18n="statLangLabel">三语界面与离线语音</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Faithful Interactive Phone Mockup (Demo Data Only) -->
+        <div class="phone-stage">
+          <div class="phone-frame" aria-label="Chatalorie 界面交互预览">
+            <div class="phone-screen">
+              <div class="phone-statusbar num">
+                <span>12:30</span>
+                <div class="phone-notch" aria-hidden="true"></div>
+                <span>5G · 92%</span>
+              </div>
+              <div class="phone-body" id="phoneBody"></div>
+            </div>
+          </div>
+
+          <div class="screen-tabs" role="tablist" aria-label="切换预览界面">
+            <button type="button" class="screen-tab active" data-screen="home" data-i18n="tabHome">首页看板</button>
+            <button type="button" class="screen-tab" data-screen="chat" data-i18n="tabChat">拍照记餐</button>
+            <button type="button" class="screen-tab" data-screen="records" data-i18n="tabRecords">记录明细</button>
+            <button type="button" class="screen-tab" data-screen="plans" data-i18n="tabPlans">摄入方案</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-App UI Modules Tour (Clean Demo Data) -->
+    <section class="band" id="screens">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="showEyebrow">界面功能一览</span>
+          <h2 data-i18n="showTitle">还原真实 App 交互结构的每一页</h2>
+          <p data-i18n="showDesc">以下均基于 Chatalorie 实际页面结构构建（使用虚构演示数据），完整展现各核心模块。</p>
+        </div>
+
+        <div class="showcase-grid" id="showcaseGrid"></div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="band" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="featEyebrow">核心功能</span>
+          <h2 data-i18n="featTitle">为真实健身与控卡场景打磨的每个细节</h2>
+          <p data-i18n="featDesc">告别繁琐的逐项搜索与表单录入，同时保留结构化数据的准确性与可控性。</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon fi-accent">📸</div>
+            <h3>拍照与外卖小票识别</h3>
+            <p>不仅能拍餐食本身，直接拍外卖订单小票也能拆解每一项菜品、估算热量与三大营养素，生成结构化草稿卡，核对确认后才写入日志。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon fi-violet">📈</div>
+            <h3>热量、宏量与训练趋势</h3>
+            <p>首页紫韵趋势卡直览 7 日均热量，记录页提供周日历、剩余热量、蛋白质/碳水/脂肪进度条、7 日堆叠柱图以及训练容量与体重曲线。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon fi-sky">📊</div>
+            <h3>Token 用量与缓存命中率</h3>
+            <p>按今日 / 7 天 / 30 天 / 全部统计请求次数、缓存命中率、输入缓存与未缓存拆分以及各模型消耗明细，自带 Key 成本一目了然。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon fi-amber">🎛</div>
+            <h3>代谢估算与弹性摄入方案</h3>
+            <p>基于 Mifflin–St Jeor 自动估算基础代谢（BMR）与日常消耗（TDEE），支持每日相同或周一至周日分别设置，滑块调比例实时换算克数。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon fi-rose">🎙</div>
+            <h3>端侧离线语音与多会话</h3>
+            <p>内置 sherpa-onnx + Silero VAD + SenseVoiceSmall 本地语音转写，停说即发；支持 <code>@记饮食</code> / <code>@记训练</code> / <code>@记体重</code> 与多会话管理。</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon fi-accent">📦</div>
+            <h3>可选开源数据包 & 本地备份</h3>
+            <p>按需下载并本地浏览 USDA Foundation Foods（CC0）与 Free Exercise DB（Unlicense）；所有日志存于本地 SQLite，随时导出或合并恢复 JSON。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Usage Walkthrough -->
+    <section class="band" id="usage">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="usageEyebrow">主要用法</span>
+          <h2 data-i18n="usageTitle">四步上手，像聊天一样完成全天记录</h2>
+          <p data-i18n="usageDesc">点击左侧步骤，查看 Chatalorie 的完整使用流程与确认机制。</p>
+        </div>
+
+        <div class="usage-layout">
+          <div class="usage-steps" id="usageSteps"></div>
+          <div class="usage-preview" id="usagePreview" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy & Architecture -->
+    <section class="band">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="privEyebrow">隐私与开放生态</span>
+          <h2 data-i18n="privTitle">数据归你所有，模型与数据源完全自主</h2>
+          <p data-i18n="privDesc">没有云端强制同步、没有账号绑定，所有敏感凭证均保存在系统安全存储中。</p>
+        </div>
+
+        <div class="privacy-grid">
+          <div class="privacy-card">
+            <strong>本地 SQLite 持久化</strong>
+            <span>饮食、训练、体重、摄入方案与对话历史全部保存在设备本地，无网也能查看与手动补录。</span>
+          </div>
+          <div class="privacy-card">
+            <strong>透明的数据流向</strong>
+            <span>仅在发起 AI 对话时将当前消息、所附照片及按需查询到的记录发往你自己配置的模型服务。</span>
+          </div>
+          <div class="privacy-card">
+            <strong>安全凭证隔离</strong>
+            <span>API Key 存入系统级安全存储（Keychain / Keystore），导出 JSON 备份时自动排除密钥。</span>
+          </div>
+          <div class="privacy-card">
+            <strong>确定性营养计算</strong>
+            <span>每条食物记录保存营养快照与来源标注，热量总计、宏量克数与训练容量均由本地代码精确汇总。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Build from Source -->
+    <section class="band" id="download">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="dlEyebrow">下载与安装</span>
+          <h2 data-i18n="dlTitle">获取 Chatalorie</h2>
+          <p data-i18n="dlDesc">点击下方按钮直接下载最新版 Android APK，或使用 Flutter 3.50+ 从源码本地构建运行。</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="download-hero-card">
+            <div>
+              <div class="release-meta">
+                <span class="version-pill num js-latest-version">v0.2.1</span>
+                <span class="release-date num" id="releaseDate">Android ARM64 · Flutter 3.50+</span>
+              </div>
+              <h3 style="margin: 14px 0 8px; font-size: 24px; font-weight: 800;">GitHub Releases 最新版本直链</h3>
+              <p style="margin: 0; color: var(--muted); font-size: 14.5px;">
+                页面自动同步 <code>foreversimon/Chatalorie</code> 最新 Release；点击「立即下载」将直接拉取最新版本安装包。
+              </p>
+            </div>
+
+            <div class="download-buttons">
+              <a class="btn btn-primary js-direct-download" href="https://github.com/foreversimon/Chatalorie/releases/download/v0.2.1/Chatalorie-v0.2.1-android-arm64.apk" download>
+                <span>⬇</span>
+                <span class="js-dl-label">立即下载 (v0.2.1)</span>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/foreversimon/Chatalorie/releases" target="_blank" rel="noopener noreferrer" data-i18n="dlAllReleases">
+                查看全部发行版
+              </a>
+            </div>
+
+            <div class="asset-list" id="releaseAssets"></div>
+          </div>
+
+          <div class="source-card">
+            <h3 data-i18n="sourceTitle">从源码运行</h3>
+            <p data-i18n="sourceDesc">需要 Flutter 3.50 或更新的稳定版。初始化脚本会自动生成 Android / iOS 平台目录与权限配置。</p>
+
+            <div class="code-block">
+              <div class="code-header">
+                <span>Shell</span>
+                <button type="button" class="copy-btn" id="copyCmdBtn" data-i18n="copy">复制</button>
+              </div>
+              <pre><code id="buildCommands">git clone https://github.com/foreversimon/Chatalorie.git
+cd Chatalorie
+dart tool/bootstrap.dart
+flutter pub get
+flutter run</code></pre>
+            </div>
+
+            <p style="font-size: 13px; color: var(--muted);">
+              Android 需安装 Android SDK；iOS 真机运行需在 macOS 的 Xcode 中配置开发者签名。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Source Star Support Banner -->
+    <section class="band" style="padding: 56px 0;">
+      <div class="container">
+        <div class="star-banner">
+          <div class="star-banner-copy">
+            <div class="star-banner-badge num">
+              <span>★</span>
+              <span data-i18n="starBannerBadge">开源共建 · 当前</span>
+              <span class="js-star-count">0</span>
+              <span>Stars</span>
+            </div>
+            <h2 data-i18n="starBannerTitle">如果用着顺手，欢迎留颗 Star</h2>
+            <p data-i18n="starBannerDesc">
+              Chatalorie 完全免费开源、本地存储无广告。觉得它有帮到你的话，在 GitHub 留一颗 Star 或分享你的使用想法，就是对持续维护最好的鼓励。
+            </p>
+          </div>
+          <div class="star-banner-actions">
+            <a class="btn btn-star" href="https://github.com/foreversimon/Chatalorie" target="_blank" rel="noopener noreferrer">
+              <span>★</span>
+              <span data-i18n="starBannerCta">顺手留颗 Star</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/foreversimon/Chatalorie/issues" target="_blank" rel="noopener noreferrer" data-i18n="starBannerIssue">
+              提个想法 / Issue
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <img src="./favicon.svg" alt="" width="24" height="24" style="border-radius: 6px;">
+        <span><strong>Chatalorie</strong> · Local-First AI Fitness &amp; Nutrition Journal</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/foreversimon/Chatalorie" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/foreversimon/Chatalorie/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/foreversimon/Chatalorie/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+        <a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener noreferrer">USDA FoodData</a>
+        <a href="https://github.com/yuhonas/free-exercise-db" target="_blank" rel="noopener noreferrer">Free Exercise DB</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
