@@ -47,3 +47,12 @@ python -m http.server 8765
    - **Source**：`Deploy from a branch`
    - **Branch**：`main` · `/ (root)`
 3. 点击 **Save**，等待约 1–2 分钟即可生效。
+
+## 请作者喝杯咖啡
+
+Chatalorie 完全免费开源、本地存储无广告。如果这个项目对你有帮助，欢迎顺手在 GitHub 留一颗 Star，也欢迎请作者喝杯咖啡支持持续维护 ☕
+
+| 微信支付 | 支付宝 |
+| :---: | :---: |
+| <img src="./assets/sponsor/wechat.png" alt="微信赞赏码" width="220" /> | <img src="./assets/sponsor/alipay.jpg" alt="支付宝收款码" width="220" /> |
+
